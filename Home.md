@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="YOUR_LOGO_URL" width="120" />
+</p>
 # 🌐 PSS Trust Wiki
 
 Welcome to the official documentation of **PSS Trust Platform** 🚀  
